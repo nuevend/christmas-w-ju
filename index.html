@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Merry Christmas</title>
+    <meta
+      name="claude:search"
+      content="A Christmas gift box website. The visitor opens a cardboard box and picks a gift: a letter, music, ASCII flowers, a graph, or a jar of paper stars with open-when notes."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Nunito:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section id="home">
+        <h1>merry christmas, babyyyy !!</h1>
+        <button id="closed" aria-label="Open your gift box">
+          <img src="images/box-closed.webp" alt="A closed cardboard gift box" />
+        </button>
+        <p>tap tap tayo guys on the box to open it</p>
+      </section>
+      <section id="box">
+        <h2>choose your fighter</h2>
+        <svg id="gifts" viewBox="0 0 1688 1147">
+          <image href="images/box-open.webp" width="1688" height="1147" /></svg
+        ><a class="btn" href="#home">close duh box</a>
+      </section>
+      <section id="letter">
+        <h2>sainty's words of affirmation</h2>
+        <div class="letter">HAI BABYYYYY,<br>
+          <br> i’ve started this letter more times than i want to admit. everything i wrote sounded either too small or too dramatic, kaya bahala na si batman kung magulo 'to pakinggan hehehehe.<br>
+          <br> merry christmas, mahal koooo ! i’m really really reallyyy glad you’re here with me po and that we made it this far.<br>
+          <br> i don’t think you know how much you’ve done for me. most of it probably didn’t feel like anything to you. you replied. you listened to me go on about the same problem again. you stayed on days when i wasn’t very fun to be around and all i have is rage in my system. you might have forgotten all of that by now kasi makakalimutin ikaw, but i haven’t.<br>
+          <br> thank you for being patient with me, bebu :DD . thank you for laughing at things that weren’t that funny, and for letting me be quiet when i didn’t have the words. with you, i don’t feel like i have to be a better, tidier version of myself. i can just show up po dala-dala ang kung anuman na emosyon ang mero'n ako and tanggap mo pa rin si sainty po.<br>
+          <br> i know this year asked a lot of you too. AAAAAAAND i hope you notice how far you’ve come, even counting the weeks when all you did was get through them. i noticed how hard you tried po to make it through those days na you're struggling. i’m proud of you so so so sooooo much, beby, and i'll make sure po na ramdam mo kung gaano ako kahanga sa'yo palagi.<br>
+          <br> i don’t know what next year will look like and even ako po ay uncertain sa kung ano ang mga haharapin natin, pero ang tanging hiling ko is that we're together to face all those battles. and rest together afterwards. and truly, ang tanging hiling ko ay sana maging mabait ang lahat ng susunod na taon sa iyo po, and kung hindi naman, i hope you'd let me sit with you until you're ready to face them.<br>
+          <br>
+          <br> mahal na mahal na mahal na mahal ikaw ni sainty po. sobra pa sa sobra. and thank you for being you, baby. i appreciate you and your presence so so much :DD<br>
+          <br> love love love,<br>
+          your freaky four eyes baby :p</div>
+        <a class="btn" href="#box">back 2 da gifts</a>
+      </section>
+      <section id="music">
+        <h2>dj, music please</h2>
+        <div id="m"></div>
+        <a class="btn" href="#box">back 2 da gifts</a>
+      </section>
+      <section id="graph">
+        <h2>how math (much) i loev you</h2>
+        <div id="d"></div>
+        <a class="btn" href="#box">back 2 da gifts</a>
+      </section>
+      <section id="flower">
+        <h2>plawers 4 you asawa kong mabango</h2>
+        <canvas
+          id="f"
+          width="600"
+          height="760"
+          role="img"
+          aria-label="A bouquet of blue lilies drawn with text characters, blooming"
+        ></canvas
+        ><br /><button class="btn" id="regrow">grow a garden</button
+        ><a class="btn" href="#box">back 2 da gifts</a>
+      </section>
+      <section id="stars">
+        <h2>open me when…</h2>
+        <p>pick any star in the jar, bebe :DD</p>
+        <div id="jar"><img src="images/jar.webp" alt="A clear glass jar" /></div>
+        <button class="btn" id="mix">shake shake fries</button><a class="btn" href="#box">back 2 da gifts</a>
+      </section>
+    </main>
+    <dialog id="note">
+      <h3></h3>
+      <p></p>
+      <form method="dialog"><button class="btn">tiklop akk sauh</button></form>
+    </dialog>
+    <script src="content.js"></script>
+    <script src="bouquet.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
