@@ -124,7 +124,7 @@ function openNote(star, note) {
     star.name === "dark blue" ? "#fff" : "#2a2540";
 
   dialog.querySelector("h3").textContent =
-    `Open me when ${note.when}`;
+    `open me when ${note.when}`;
 
   dialog.querySelector("p").textContent = note.message;
 
